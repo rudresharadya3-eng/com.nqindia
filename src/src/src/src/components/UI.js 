@@ -1,0 +1,23 @@
+import React from 'react';
+import { View, Text, TextInput, TouchableOpacity, StyleSheet } from 'react-native';
+
+export const Input = (props) => (
+  <TextInput {...props} style={[styles.input, props.style]} placeholderTextColor="#8aa4c8" />
+);
+
+export const Button = ({ title, onPress, style }) => (
+  <TouchableOpacity onPress={onPress} style={[styles.btn, style]}>
+    <Text style={styles.btnText}>{title}</Text>
+  </TouchableOpacity>
+);
+
+export const Screen = ({ children }) => (
+  <View style={styles.screen}>{children}</View>
+);
+
+const styles = StyleSheet.create({
+  screen: { flex: 1, padding: 20, backgroundColor: '#0E6DCC10' },
+  input: { backgroundColor: '#fff', borderRadius: 12, padding: 14, marginVertical: 8, borderWidth: 1, borderColor: '#d9e2ef' },
+  btn: { backgroundColor: '#0E6DCC', padding: 14, borderRadius: 12, alignItems: 'center', marginVertical: 10 },
+  btnText: { color: '#fff', fontWeight: '700' },
+});

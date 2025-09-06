@@ -1,0 +1,1 @@
+<Image source={require("logo/assets/logo.png")} style={styles.logo} />

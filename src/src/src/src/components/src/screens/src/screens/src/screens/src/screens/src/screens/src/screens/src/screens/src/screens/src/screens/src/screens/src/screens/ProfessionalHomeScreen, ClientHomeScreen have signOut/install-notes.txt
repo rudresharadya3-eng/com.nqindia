@@ -1,0 +1,9 @@
+// In terminal (Node 18/20):
+// npx create-expo-app noq-india
+// cd noq-india
+// mkdir -p src/screens src/components assets
+// add files above
+// npm i react-native-webview
+// npx expo install expo @react-navigation/native @react-navigation/native-stack react-native-screens react-native-safe-area-context firebase
+// npm start
+// In Metro UI, set Connection -> Tunnel; open in Expo Go on your phone.
