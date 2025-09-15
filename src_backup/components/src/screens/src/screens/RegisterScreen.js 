@@ -1,0 +1,31 @@
+import React, { useState } from 'react';
+import { View, Text, Alert } from 'react-native';
+import { createUserWithEmailAndPassword } from 'firebase/auth';
+import { doc, setDoc } from 'firebase/firestore';
+import { auth, db } from '../firebaseConfig';
+import { Button, Input, Screen } from '../components/UI';
+
+export default function RegisterScreen({ navigation }) {
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [name, setName] = useState('');
+
+  const register = async () => {
+    try {
+      const cred = await createUserWithEmailAndPassword(auth, email.trim(), password);
+      await setDoc(doc(db, 'users', cred.user.uid), { name, email: email.trim(), role: null, createdAt: Date.now() });
+    } catch (e) {
+      Alert.alert('Register failed', e.message);
+    }
+  };
+
+  return (
+    <Screen>
+      <Text style={{ fontSize: 28, fontWeight: '800', marginBottom: 16 }}>Create account</Text>
+      <Input placeholder="Full name" value={name} onChangeText={setName} />
+      <Input placeholder="Email" keyboardType="email-address" value={email} onChangeText={setEmail} />
+      <Input placeholder="Password" secureTextEntry value={password} onChangeText={setPassword} />
+      <Button title="Sign up" onPress={register} />
+    </Screen>
+  );
+}

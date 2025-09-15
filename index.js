@@ -1,4 +1,3 @@
 import { registerRootComponent } from 'expo';
-import App from './src/App'; // or wherever your App.js is inside src
-
-registerRootComponent(App);App.js
+import App from './App';  // Must match App.js path
+registerRootComponent(App);

@@ -1,1 +1,9 @@
+.expo/
+.expo/
+.expo/
+.expo/
 
+# Expo
+.expo
+dist/
+web-build/

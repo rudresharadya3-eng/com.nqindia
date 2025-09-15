@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "NQINDIA",
+    "slug": "nq-india",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.raradhya.noqindia"
+    },
+    "android": {
+      "package": "com.raradhya.noqindia",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "versionCode": 5
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8e10a063-e781-4e8e-b049-4bc3bd10fc40"
+      }
+    }
+  }
+}
