@@ -2,6 +2,12 @@
   "expo": {
     "name": "NQINDIA",
     "slug": "nq-india",
+    "scheme": "noq",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,13 +16,10 @@
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "updates": {
-      "fallbackToCacheTimeout": 0,
-      "url": "https://u.expo.dev/8e10a063-e781-4e8e-b049-4bc3bd10fc40"
-    },
     "assetBundlePatterns": [
       "**/*"
     ],
+    "jsEngine": "jsc",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.raradhya.noqindia"
@@ -27,7 +30,11 @@
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#ffffff"
       },
-      "versionCode": 9
+      "edgeToEdgeEnabled": true,
+      "versionCode": 4
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
     },
     "extra": {
       "eas": {
@@ -36,6 +43,9 @@
     },
     "runtimeVersion": {
       "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/8e10a063-e781-4e8e-b049-4bc3bd10fc40"
     }
   }
 }
