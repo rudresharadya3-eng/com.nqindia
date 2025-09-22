@@ -1,0 +1,39 @@
+apply plugin: "com.android.application"
+apply plugin: "org.jetbrains.kotlin.android"
+apply plugin: "com.facebook.react"
+
+android {
+    namespace "com.nqindia"
+    compileSdk 35
+    buildToolsVersion "35.0.0"
+    ndkVersion "26.1.10909125"
+
+    defaultConfig {
+        applicationId "com.nqindia"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(System.getenv("MYAPP_UPLOAD_STORE_FILE") ?: "my-key.keystore")
+            storePassword System.getenv("MYAPP_UPLOAD_STORE_PASSWORD") ?: "999999"
+            keyAlias System.getenv("MYAPP_UPLOAD_KEY_ALIAS") ?: "my-key-alias"
+            keyPassword System.getenv("MYAPP_UPLOAD_KEY_PASSWORD") ?: "99999"
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled false
+            shrinkResources false
+        }
+    }
+}
+
+dependencies {
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.25"
+}
