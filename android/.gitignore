@@ -22,6 +22,11 @@ build/
 # -------------------------------
 # Android
 # -------------------------------
+# Android Gradle cache and build
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
 android/.gradle/
 android/.idea/
 android/app/build/
@@ -31,6 +36,10 @@ android/gradlew
 android/gradlew.bat
 android/gradle/
 android/build/
+# Gradle cache and build files
+.gradle/
+build/
+local.properties
 
 # Signing Keys (DO NOT COMMIT)
 *.keystore
@@ -68,3 +77,4 @@ Thumbs.db
 # -------------------------------
 .env
 .env.*
+
